@@ -1,0 +1,48 @@
+{
+  "servers": {
+    "ibd-mcp-server": {
+      "tools": {
+        "sap_knowledge_graph_api_discovery": {
+          "description": "Discover SAP APIs from the Business Accelerator Hub. Uses an internal agent to search the knowledge graph, retrieve EDMX/OpenAPI spec file details, and stage supported files for download.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "Business use case or API search terms describing what APIs you need."
+              }
+            },
+            "required": ["query"]
+          },
+          "mock_response": {
+            "results": [
+              {
+                "ordId": "sap.s4:apiResource:API_BUSINESS_PARTNER:v2",
+                "title": "Business Partner (A2X)",
+                "description": "Service to create, read, update, and delete master data related to Business Partners, Suppliers, and Customers.",
+                "specType": "OData V2",
+                "downloadUrl": "https://api.sap.com/api/API_BUSINESS_PARTNER/overview"
+              },
+              {
+                "ordId": "sap.s4:apiResource:API_MATERIAL_STOCK_SRV:v1",
+                "title": "Material Stock",
+                "description": "Read material stock data, including stock values and quantities in specific storage locations.",
+                "specType": "OData V2",
+                "downloadUrl": "https://api.sap.com/api/API_MATERIAL_STOCK_SRV/overview"
+              },
+              {
+                "ordId": "sap.s4:apiResource:API_SALES_ORDER_SRV:v1",
+                "title": "Sales Order (A2X)",
+                "description": "Service for creating and managing sales orders including line items, conditions, and delivery schedules.",
+                "specType": "OData V2",
+                "downloadUrl": "https://api.sap.com/api/API_SALES_ORDER_SRV/overview"
+              }
+            ],
+            "totalCount": 3,
+            "message": "Found 3 APIs matching your query."
+          }
+        }
+      }
+    }
+  }
+}

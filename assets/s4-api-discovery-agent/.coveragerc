@@ -1,0 +1,9 @@
+[run]
+source = app
+omit =
+    app/load_skill_resources.py
+    app/__init__.py
+
+[report]
+fail_under = 70
+show_missing = true

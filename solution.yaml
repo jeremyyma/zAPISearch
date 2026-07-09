@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: s4-api-discovery-bea52
+  version: 1.0.0
+  description: AI agent that helps developers and integrators discover APIs available in SAP S/4HANA systems using natural language.
+
+assets:
+  - ref: ./assets/s4-api-discovery-agent/asset.yaml
